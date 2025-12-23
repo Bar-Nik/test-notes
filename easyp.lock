@@ -1,0 +1,3 @@
+github.com/bufbuild/protoc-gen-validate v0.0.0-20251215065431-30a917216358a22c5cf84ed509a79e3738f46e84 h1:ZZ5JyUkmrj9OBHM+gOCzeL5L/pAKVbsUl051yhhJTjU=
+github.com/googleapis/googleapis v0.0.0-20251219134327-347b0e45a6ec42e183e44ce11e0cb0eaf7f24caa h1:0G+FLOEczrZIS6LHxzSfu596lbpPlXidIhKOBWpgOhQ=
+github.com/grpc-ecosystem/grpc-gateway v0.0.0-20251220003957-4abd9dca87065200fb2960d8f56ca2843e9a1644 h1:qihtPAOYuB5MmdtIx/0GX3DZrVBCp/kZz2iolgsuOys=

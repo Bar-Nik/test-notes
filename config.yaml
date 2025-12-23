@@ -1,0 +1,6 @@
+host: "0.0.0.0:8080"
+host_grpc: "127.0.0.1:8081"
+migrate_dir: "file:///home/nikolay/GoProjects/test_notes/migrations" 
+driver: "postgres"
+dsn: "postgres://user_svc:user_pass@localhost:5436/user_db?sslmode=disable"
+loglevel: 4

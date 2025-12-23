@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+package api.proto.v1;
+
+option go_package = ".;pb";
+
+import "google/protobuf/timestamp.proto";
+
+service NotesApi{
+    rpc GetNote(GetNoteRequest) returns (GetNoteResponse);
+    rpc GetNotes(GetNotesRequest) returns (GetNotesResponse);
+    rpc DeleteNote(DeleteNoteRequest) returns (DeleteNoteResponse);
+    rpc AddNote(AddNoteRequest) returns (AddNoteResponse);
+}
+
+message GetNoteRequest{
+    string id = 1;
+}
+message GetNoteResponse{
+    Note note = 1;
+}
+
+message GetNotesRequest{}
+message GetNotesResponse{
+    repeated Note notes = 1;
+}
+
+message DeleteNoteRequest{
+    string id = 1;
+}
+message DeleteNoteResponse{}
+
+message AddNoteRequest{
+    string text = 1;
+}
+message AddNoteResponse{
+    Note note = 1;
+}
+
+message Note{
+    string id = 1;
+    string text = 2;
+    google.protobuf.Timestamp created_at = 3;
+    google.protobuf.Timestamp updated_at = 4;
+}
+

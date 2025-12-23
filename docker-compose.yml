@@ -1,0 +1,18 @@
+volumes:
+  postgres:
+
+services:
+
+  postgres:
+    image: postgres:16.1
+    container_name: "notes_db"
+    restart: unless-stopped
+    volumes:
+      - "postgres:/var/lib/postgresql/data"
+    environment:
+      POSTGRES_DB: "user_db"
+      POSTGRES_USER: "user_svc"
+      POSTGRES_PASSWORD: "user_pass"
+    ports:
+      - 5436:5432
+  
